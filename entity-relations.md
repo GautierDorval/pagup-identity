@@ -44,9 +44,9 @@ Each property has a distinct mandate. They must not be treated as interchangeabl
 
 ### 5. interpretive-seo.org — Interpretive SEO framework
 
-- **Role**: Applied framework for interpretive SEO
+- **Role**: Specialized definition of Interpretive SEO and documentation of public applications
 - **URL**: https://interpretive-seo.org
-- **Relationship to Pagup**: Initiated and architected by Gautier Dorval. Pagup applies this methodology.
+- **Relationship to Pagup**: Initiated and architected by Gautier Dorval. Pagup applies these principles in its own professional methods.
 
 ### 6. inferenslab.org — Public research laboratory
 

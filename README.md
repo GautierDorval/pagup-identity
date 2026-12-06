@@ -34,7 +34,7 @@ The doctrine itself is defined on [gautierdorval.com](https://gautierdorval.com/
 - **Distributed authority map**: [gautierdorval.com/distributed-authority-map.json](https://gautierdorval.com/distributed-authority-map.json)
 - **AI governance entrypoint**: [gautierdorval.com/.well-known/ai-governance.json](https://gautierdorval.com/.well-known/ai-governance.json)
 - **Interpretive Governance standard**: [interpretive-governance.org](https://interpretive-governance.org/)
-- **Interpretive SEO framework**: [interpretive-seo.org](https://interpretive-seo.org/)
+- **Interpretive SEO definition and applications**: [interpretive-seo.org](https://interpretive-seo.org/definition/)
 - **Public research laboratory**: [inferenslab.org](https://inferenslab.org/)
 
 ## Repository contents

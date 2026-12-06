@@ -14,7 +14,7 @@ All descriptions reflect factual scope and responsibility as of the date indicat
 
 ## Terminology
 
-The terms used in this repository (interpretive governance, interpretive SEO, digital readability, semantic architecture, machine-first, etc.) are defined canonically on [gautierdorval.com/definitions/](https://gautierdorval.com/definitions/). This repository uses them but does not define them.
+Gautier Dorval’s [definitions registry](https://gautierdorval.com/definitions/) provides authorial context. [Interpretive SEO](https://interpretive-seo.org/definition/) maintains the specialized term and application documentation. [Interpretive Governance](https://interpretive-governance.org/) maintains its parent framework. Pagup uses these references in its professional work.
 
 The same applies to reconstruction fidelity, used in `scope.md`. The [fidelity term map](https://github.com/GautierDorval/interpretive-governance-manifest/blob/main/concepts/fidelity-term-map.md) separates that concept from applicability fidelity, evidence of fidelity and metrics with similar names, and states what each one assesses. Using the term in an engagement does not make reconstruction fidelity a Pagup concept, and it does not turn engagement observations into measured results.
 
