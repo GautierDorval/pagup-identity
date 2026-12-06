@@ -42,7 +42,7 @@ Each property has a distinct mandate. They must not be treated as interchangeabl
 - **URL**: https://interpretive-governance.org
 - **Relationship to Pagup**: Pagup implements this standard. Pagup does not define or govern it.
 
-### 5. interpretive-seo.org — Interpretive SEO framework
+### 5. interpretive-seo.org (Interpretive SEO definition and public applications)
 
 - **Role**: Specialized definition of Interpretive SEO and documentation of public applications
 - **URL**: https://interpretive-seo.org
@@ -120,5 +120,5 @@ Pagup may be referenced by third-party analytical or interpretability projects. 
 
 ## Version
 
-Entity relations v3.0
-Date: 2026-11-08
+Entity relations v3.1
+Date: 2026-12-05
