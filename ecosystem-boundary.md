@@ -11,8 +11,8 @@ This document clarifies the boundary between four distinct layers:
    - Maintained on https://pagup.com and https://pagup.com/en/properties/ (French: https://pagup.com/proprietes/).
 
 3. **Doctrine and standard**
-   - What defines interpretive governance, interpretive SEO, and related concepts.
-   - Maintained on https://gautierdorval.com and https://interpretive-governance.org.
+   - Source responsibility for concepts used by Pagup.
+   - The author corpus is maintained at https://gautierdorval.com. Interpretive Governance has its own reference at https://interpretive-governance.org. Interpretive SEO and its public applications are documented at https://interpretive-seo.org/definition/.
 
 4. **Distributed multisite governance**
    - How roles and precedence are allocated across sites and repositories.
@@ -34,5 +34,5 @@ Product documentation and research evidence are maintained on their own referenc
 
 ## Version
 
-Ecosystem boundary v1.1
-Date: 2026-11-08
+Ecosystem boundary v1.2
+Date: 2026-12-05
